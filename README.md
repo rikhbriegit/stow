@@ -4,6 +4,8 @@ An Android vault for the documents people need when the network is gone: ID card
 
 Built for **#BuildHybridAI 2026 (Firebase AI Logic)**. Demo video: https://youtu.be/FoN1YyyYfog
 
+**Install:** download [release/Stow-0.8.5.apk](release/Stow-0.8.5.apk) (debug-signed, Android 8.0+; on-device answers need a phone with Gemini Nano).
+
 ## Firebase AI Logic: hybrid inference
 
 | Mode | Firebase AI Logic setting | Used for |
